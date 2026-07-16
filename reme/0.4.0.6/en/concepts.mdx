@@ -5,6 +5,29 @@ description: "The principles and trade-offs behind ReMe's file-native agent memo
 
 ReMe is not defined by one retrieval algorithm or pipeline. It starts from a set of judgments about long-term agent memory: users should own it, it should grow from experience, and people and agents should be able to understand and correct it together.
 
+## Design Philosophy
+
+ReMe is not a stack of features but a derivation grounded in cognitive science: a hierarchical file pipeline derived from complementary learning systems and event-construction theory, biomimetic links motivated by spreading activation theory, and a shared extended mind between human and agent.
+
+### Brain-Inspired Multi-Level Processing
+
+Human memory is not a single container but a multi-level processing system. Complementary learning systems (CLS) theory holds that the hippocampus rapidly binds new experience while the neocortex slowly consolidates general knowledge—each requiring its own representational space and a time-extended transfer process. ReMe translates this into a four-layer processing cascade:
+
+- `resource/`: early preprocessing of cross-modal materials
+- `session/`: event-structured records of interactions
+- `daily/`: episodic cards retaining spatiotemporal context
+- `digest/`: long-term semantic knowledge untethered from time
+
+This layering lets memory grow from raw experience while progressively refining reusable understanding, rather than accumulating conflicts and stale information in flat storage.
+
+### Biomimetic Links and the Extended Mind
+
+Spreading activation theory calls for explicit, traversable semantic associations. ReMe replaces traditional foreign keys with Wikilinks, organizing four file layers into a readable and editable semantic network. Each link not only points to a concrete file but also externalizes an associative path, making the network topology itself part of the cognitive process.
+
+The extended-mind hypothesis holds that external tools can become part of a cognitive system. Markdown serves as a cognitive prosthesis: users can edit files directly, and editing itself is a form of generative re-encoding. ReMe treats memory as a knowledge garden co-built by human and agent—readability and editability are central to cognitive quality, not peripheral.
+
+These theoretical judgments lead to concrete engineering choices: memory should exist as files, be refined from experience rather than naively stored, support joint human-agent understanding and correction, and maintain traceable associative structure.
+
 ## Memory as File
 
 Long-term memory should not exist only as internal database rows or temporary prompt text. ReMe stores memory as local files that users can read, search, edit, move, delete, back up, and version with ordinary tools.
